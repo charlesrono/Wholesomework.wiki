@@ -1,0 +1,1 @@
+Wholesomework is an Employee Wellness Tracker  platform that helps track and improve employee wellness through surveys, challenges, and virtual coaching sessions and avoid burnout which will cause a company to lose its revenue.
